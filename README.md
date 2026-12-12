@@ -5,6 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/mechagdynia/whisperx-rocm/blob/main/LICENSE)
 [![Zero dependencies](https://img.shields.io/badge/deps-0%20(stdlib--only)-brightgreen.svg)](https://pypi.org/project/whisperx-rocm/)
 [![Docker](https://img.shields.io/badge/Docker-GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/mechagdynia/whisperx-rocm/pkgs/container/whisperx-rocm)
+[![ROCm](https://img.shields.io/badge/AMD_ROCm-6.4--7.2-ED1C24?logo=amd&logoColor=white)](https://rocm.docs.amd.com/)
+[![Docker Build](https://github.com/mechagdynia/whisperx-rocm/actions/workflows/docker.yml/badge.svg)](https://github.com/mechagdynia/whisperx-rocm/actions/workflows/docker.yml)
 
 **Zero-dependency AMD ROCm installer, environment manager, and doctor for [faster-whisper](https://github.com/SYSTRAN/faster-whisper) and [WhisperX](https://github.com/m-bain/whisperX) on Linux GPUs.**
 
