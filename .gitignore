@@ -1,0 +1,60 @@
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test / coverage artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pyright_cache/
+.tox/
+.nox/
+
+# Secrets / local credentials — NEVER commit
+.env
+.env.*
+!.env.example
+.pypirc
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+credentials*
+
+# Logs
+*.log
+
+# Editors / IDEs / agent directories
+.idea/
+.vscode/
+.roo/
+.cursor/
+.claude/
+.agents/
+.zoo/
+*.swp
+.DS_Store
+
+# Local skills / personal config
+.local/
+skills/
